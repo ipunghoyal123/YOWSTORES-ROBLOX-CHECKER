@@ -111,4 +111,6 @@ app.get("/api/users/:id/membership-dates", async (req, res) => {
 });
 
 app.get("/health", (_req, res) => res.json({ ok: true }));
-app.listen(PORT, () => console.log(`YOWSTORES Roblox Checker listening on ${PORT}`));
+if (require.main === module) app.listen(PORT, () => console.log(`YOWSTORES Roblox Checker listening on ${PORT}`));
+
+module.exports = app;
